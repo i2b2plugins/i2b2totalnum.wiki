@@ -1,6 +1,3 @@
-# totalnum_tools
-Tools that assist with analytics on i2b2 patient count data.
-
 ## About the Patient Counting Scripts
 
 The i2b2 patient counting scripts are part of the [main i2b2 data repository](https://github.com/i2b2/i2b2-data). They are documented in detail in the [i2b2 installation guide](https://community.i2b2.org/wiki/pages/viewpage.action?pageId=83001346). Here we provide information so that ENACT Sites can use the DQ Explorer with the output of these scripts.
