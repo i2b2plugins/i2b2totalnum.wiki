@@ -1,3 +1,17 @@
+# totalnum_tools
+Tools that assist with analytics on i2b2 patient count data.
+
+## About the Patient Counting Scripts
+
+The i2b2 patient counting scripts are part of the [main i2b2 data repository](https://github.com/i2b2/i2b2-data). They are documented in detail in the [i2b2 installation guide](https://community.i2b2.org/wiki/pages/viewpage.action?pageId=83001346). Here we provide information so that ENACT Sites can use the DQ Explorer with the output of these scripts.
+
+## To participate in the ENACT Data Quality initiatives (for ENACT sites):
+
+1. *Run the Scripts*. The scripts will count the total number of patients for every item in your ontology, and fill these in the c_totalnum column of your ontology tables. This can be used for internal quality checks and will display in the i2b2 query tool (not SHRINE), to help researchers pick ontology items that have data behind them.
+2. *Export the obfuscated totalnum_report table as a CSV file*. This file can be loaded into the DQ Explorer to find data quality problems through comparison with ENACT network averages. 
+3. *Consider being a part of ENACT network-wide statistics*. The obfuscated reports of sites’ totalnums can be submitted to ENACT. These reports will be aggregated and average percents (not counts) of pa and analyzed by quality checking / exploring tools. (This obfuscation is essentially the same as sharing SHRINE counts; it is obfuscated the same way.) 
+3. *Consent to being part of a public file of network-wide averages.* In ACT, we are writing a manuscript about #2, in which we will distribute “network-wide” averages (averages of the percent of patients at each participating site). If you would like to participate, you will be a named author on the paper. 
+
 # i2b2totalnum
 Current development projects around patient counting scripts for i2b2. 
 
